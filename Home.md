@@ -1,0 +1,49 @@
+# Welcome to the takaful-calculator wiki page!
+> Lets track project progress.
+---
+
+> Application Development
+
+## Feb 11, 2025
+- (Continue) Develop application interface.
+- - design interface elements.
+
+## Feb 10, 2025
+- (Continue) Develop application components.
+- - improve component state and transferability.
+- - improve layout and consistency.
+- - code housekeeping.
+- - optimize app performance and robustness.
+
+## Feb 9, 2025
+- (Continue) Develop application components.
+- - fix bugs, improve code readability and reusability.
+- - add functionality and better supports
+- - add theme support.
+
+## Feb 8, 2025
+- Setup application core.
+- Develop application components.
+--  Glider
+- - Slider
+- - Counter
+- - Number
+- Add basic styles and responsive controls.
+
+> Initial Development
+
+## Feb 6, 2025
+- Setup website pages and initial theme.
+- Setup website navigation.
+- Build initial takaful-calculator app.
+- Setup development logs.
+
+> Project Initiation
+
+## Feb 5, 2025
+- Onboarding Session
+- Initialize project workspace with directory structure, starter files and error pages.
+
+## Feb 4, 2025
+- Create README.md
+- Create LICENSE.md
