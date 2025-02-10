@@ -1,5 +1,5 @@
 # Takaful Calculator Wiki Page
-> Lets track project progress.
+Lets track project progress
 ---
 
 > Application Development
