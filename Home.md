@@ -1,4 +1,4 @@
-# Welcome to the takaful-calculator wiki page!
+# Takaful Calculator Wiki Page
 > Lets track project progress.
 ---
 
