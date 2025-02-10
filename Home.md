@@ -1,8 +1,12 @@
-> # [Takaful Calculator][site] Wiki Page
+> # Takaful Calculator Wiki Page
 > Lets track project progress
 ---
 
-[site][https://techie-joe.github.io/takaful-calculator]
+See :
+[**Code**](https://github.com/techie-joe/takaful-calculator) : 
+[**Site**](https://techie-joe.github.io/takaful-calculator)
+
+---
 
 > Application Development
 
