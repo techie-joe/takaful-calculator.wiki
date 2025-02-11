@@ -14,6 +14,11 @@ See :
 ## Feb 11, 2025
 - (Continue) Develop application interface.
 - - design interface elements.
+- - feat: add calculator UI with new input fields and update styles.
+- - housekeep and optimize components and calculator input elements.
+- - fix: resolve issues and enhance user interaction.
+- - feat: add tester module with slider, counter, and input components.
+- - style: update CSS for improved layout and input styling.
 
 ## Feb 10, 2025
 - (Continue) Develop application components.
